@@ -1,7 +1,10 @@
 # 🚀 Auto Facebook Post & Cookie Manager
 
 Ứng dụng tự động hóa trên nền tảng **Playwright Chromium** giúp quản lý phiên đăng nhập bằng **Facebook Cookies** và tự động đăng bài hàng loạt lên các **Hội nhóm (Facebook Groups)** kèm hình ảnh hoặc video, hỗ trợ cấu hình kép qua `config/config.json` hoặc **Web Dashboard** trực quan.
-Download tại: 
+<img src="https://raw.githubusercontent.com/genyhomes/vnifbauto/refs/heads/main/Screenshot%202026-12-04%20111236.jpg">
+
+**Download tại:**  https://forumviet.com/threads/phan-mem-auto-facebook-post-vao-cac-group-su-dung-cookie-mien-phi.9186/
+
 ## ✨ Tính năng chính
 
 - **Quản lý Facebook Cookies:** Trích xuất Cookie sau khi đăng nhập thủ công (`Get Cookie`), nhập Cookie thủ công (JSON / chuỗi `c_user=...; xs=...;`), nạp Cookie vào phiên Chromium riêng biệt và kiểm tra trạng thái **LIVE / DIE / CHECKPOINT**.
