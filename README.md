@@ -5,6 +5,8 @@
 
 **Download tại:** https://zalo.me/g/kokpgbess9ynjjkldirc
 
+Video: https://www.youtube.com/watch?v=3Za7Zw0GxDE
+
 ## ✨ Tính năng chính
 
 - **Quản lý Facebook Cookies:** Trích xuất Cookie sau khi đăng nhập thủ công (`Get Cookie`), nhập Cookie thủ công (JSON / chuỗi `c_user=...; xs=...;`), nạp Cookie vào phiên Chromium riêng biệt và kiểm tra trạng thái **LIVE / DIE / CHECKPOINT**.
