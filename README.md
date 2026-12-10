@@ -3,7 +3,7 @@
 Ứng dụng tự động hóa trên nền tảng **Playwright Chromium** giúp quản lý phiên đăng nhập bằng **Facebook Cookies** và tự động đăng bài hàng loạt lên các **Hội nhóm (Facebook Groups)** kèm hình ảnh hoặc video, hỗ trợ cấu hình kép qua `config/config.json` hoặc **Web Dashboard** trực quan.
 <img src="https://raw.githubusercontent.com/genyhomes/vnifbauto/refs/heads/main/Screenshot%202026-12-04%20111236.jpg">
 
-**Download tại:**  https://forumviet.com/threads/phan-mem-auto-facebook-post-vao-cac-group-su-dung-cookie-mien-phi.9186/
+**Download tại:** https://zalo.me/g/kokpgbess9ynjjkldirc
 
 ## ✨ Tính năng chính
 
